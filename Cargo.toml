@@ -79,10 +79,10 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt", "json"] }
 
 # SciRS2 dependencies (from crates.io)
-scirs2-core = { version = "0.6.5", features = ["random"] }
-scirs2-linalg = "0.6.5"
-scirs2-autograd = "0.6.5"
-scirs2-optimize = "0.6.5"
+scirs2-core = { version = "0.6.6", features = ["random"] }
+scirs2-linalg = "0.6.6"
+scirs2-autograd = "0.6.6"
+scirs2-optimize = "0.6.6"
 
 # ToRSh dependencies (from crates.io) - Pure Rust PyTorch alternative
 torsh-core = "0.2.0"
@@ -142,7 +142,7 @@ oxicuda-solver  = "0.5.5"
 oxicuda-sparse  = "0.5.5"
 
 # SciRS2 sparse support
-scirs2-sparse = "0.6.5"
+scirs2-sparse = "0.6.6"
 
 
 [patch.crates-io]

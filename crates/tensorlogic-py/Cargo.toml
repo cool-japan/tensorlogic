@@ -39,7 +39,7 @@ tensorlogic-infer = { version = "0.1.3", path = "../tensorlogic-infer" }
 tensorlogic-adapters = { version = "0.1.3", path = "../tensorlogic-adapters" }
 tensorlogic-scirs-backend = { version = "0.1.3", path = "../tensorlogic-scirs-backend" }
 tensorlogic-oxirs-bridge = { version = "0.1.3", path = "../tensorlogic-oxirs-bridge" }
-scirs2-core = "0.6.5"
+scirs2-core = "0.6.6"
 
 [package.metadata.maturin]
 # optional: maturin build config
